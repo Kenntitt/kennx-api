@@ -5,23 +5,23 @@ import moment from 'moment-timezone';
 ────────────────────────────────────────*/
 
 // ─── OWNER ────────────────────────────
-global.owner      = ['6288987481123'];          // nomor owner (tanpa +)
+global.owner      = [''];          // nomor owner (tanpa +)
 global.nameowner  = 'KennDev';
-global.nomorown   = '6288987481123';
+global.nomorown   = '';
 
 // ─── BOT ──────────────────────────────
 global.namebot    = 'ayanaMD';
-global.version    = '1.0.0';
+global.version    = '1.1.1';
 global.wm         = '© ayanaMD by KennDev';
 global.packname   = 'ayanaMD';
 global.author     = 'KennDev';
 global.isPairing  = true;          // true = pairing code, false = QR
 global.gconly     = false;         // true = group only mode
 global.selfMode   = false;         // true = self / owner only
-global.apikey     = 'kennihbrok'; //isi dengan apikey kamu
+global.apikey     = ''; //isi dengan apikey kamu
 
 // ─── LINK ─────────────────────────────
-global.sourceUrl  = 'https://github.com/Fiisya/simple-wabot';
+global.sourceUrl  = '';
 global.sgc        = 'https://chat.whatsapp.com/JSBBuF3ciRO48tlhkSu5kt?mode=gi_t';
 
 // ─── THUMBNAIL ────────────────────────
